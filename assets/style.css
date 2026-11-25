@@ -68,3 +68,7 @@ nav{display:flex;flex-wrap:wrap;justify-content:flex-end}
 .seo a,.page a,.tips a,.note a,footer a{text-decoration:underline}
 .share a,nav a,.brand{text-decoration:none}
 pre{overflow-x:auto;background:#f1f5f9;padding:12px 14px;border-radius:8px;margin:10px 0}pre code{background:none;padding:0}
+
+/* SEO additions: author line and breadcrumb (added 2026-11-25) */
+.byline{color:var(--mut);font-size:.9rem;margin:4px 0 14px}
+.crumbs{font-size:.85rem;color:var(--mut);margin:14px 0 4px}.crumbs a{color:var(--mut)}

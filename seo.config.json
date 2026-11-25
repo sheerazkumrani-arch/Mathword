@@ -1,0 +1,64 @@
+{
+  "_help": "One line per page. 'updated' = the date you last changed the page text in a real way (YYYY-MM-DD). 'type' = guide (gets author line + Article schema) or page. New pages not listed here still work: the build uses type 'guide' and warns you to add a date.",
+  "site": {
+    "name": "MathToWord",
+    "url": "https://mathword.vercel.app",
+    "author": "Sheeraz Khan",
+    "authorUrl": "/about",
+    "published": "2026-11-08"
+  },
+  "pages": {
+    "about.html": {
+      "type": "page",
+      "updated": "2026-11-08"
+    },
+    "chatgpt-math-to-word.html": {
+      "type": "guide",
+      "updated": "2026-11-08"
+    },
+    "contact.html": {
+      "type": "page",
+      "updated": "2026-11-08"
+    },
+    "convert-latex-to-word.html": {
+      "type": "guide",
+      "updated": "2026-11-08"
+    },
+    "copy-chatgpt-answer-to-word.html": {
+      "type": "guide",
+      "updated": "2026-11-08"
+    },
+    "faq.html": {
+      "type": "page",
+      "updated": "2026-11-08"
+    },
+    "fix-word-equation-errors.html": {
+      "type": "guide",
+      "updated": "2026-11-25"
+    },
+    "how-to-use.html": {
+      "type": "guide",
+      "updated": "2026-11-08"
+    },
+    "index.html": {
+      "type": "page",
+      "updated": "2026-11-25"
+    },
+    "latex-cheat-sheet.html": {
+      "type": "guide",
+      "updated": "2026-11-08"
+    },
+    "make-chatgpt-equations-editable-in-word.html": {
+      "type": "guide",
+      "updated": "2026-11-08"
+    },
+    "privacy.html": {
+      "type": "page",
+      "updated": "2026-11-08"
+    },
+    "word-equation-editor-guide.html": {
+      "type": "guide",
+      "updated": "2026-11-25"
+    }
+  }
+}
